@@ -1,0 +1,10 @@
+<link rel="stylesheet" href="/style.css">
+<h1>Edit Person</h1>
+<form action="/person/<%= person._id %>?_method=PUT" method="POST">
+    Name: <input type="text" name="name" value="<%= person.name %>" required><br>
+    Age: <input type="number" name="age" value="<%= person.age %>" required><br>
+    Gender: <input type="text" name="gender" value="<%= person.gender %>" required><br>
+    Mobile: <input type="text" name="mobile" value="<%= person.mobile %>" required><br>
+    <button type="submit">Update</button>
+</form>
+<a href="/person">Back</a>

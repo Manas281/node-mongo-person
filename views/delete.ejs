@@ -1,0 +1,7 @@
+<link rel="stylesheet" href="/style.css">
+<h1>Delete Person</h1>
+<p>Are you sure you want to delete <strong><%= person.name %></strong>?</p>
+<form action="/person/<%= person._id %>?_method=DELETE" method="POST">
+    <button class="delete-btn">Yes, Delete</button>
+    <a href="/person">Cancel</a>
+</form>
